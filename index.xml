@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Homepage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 150px;
+            background: #f5f5f7;
+            color: #222;
+        }
+        h1 {
+            font-size: 48px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello, I am Hongju Park.</h1>
+    <p>About Me | Projects | Contact</p>
+</body>
+</html>
