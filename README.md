@@ -1,2 +1,2 @@
-# -https-hjpark0820.github.io
+# hjpark0820.github.io
 Hongju's personal web
